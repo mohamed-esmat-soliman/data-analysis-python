@@ -1,5 +1,7 @@
 # Restaurant Tips: data analysis with pandas
 
+> Starter practice project, built with help while learning pandas. Not original work.
+
 A first end-to-end analysis of a small public dataset: 244 restaurant bills, each with the total, the tip, the day, lunch or dinner, the party size and whether the customer smoked.
 
 ## What is inside
@@ -35,9 +37,9 @@ Run the cells from top to bottom.
 
 One restaurant, 244 bills: this describes the sample, not every restaurant.
 
-## What I learned
+## Concepts covered
 
-- How to look at a new dataset before analysing it: shape, types, missing values, duplicates.
+- Looking at a new dataset before analysing it: shape, types, missing values, duplicates.
 - Why a percentage is a better measure than an absolute number for comparing tips.
 - How `groupby` plus `agg` answers most simple questions in one line.
 - How to turn a table into a chart that actually shows the answer.
